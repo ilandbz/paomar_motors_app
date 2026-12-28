@@ -122,7 +122,7 @@ class _PosScreenState extends ConsumerState<PosScreen> {
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
         builder: (_) => ProductVisionScanner(
-          title: 'Agregar al Carrito POS',
+          title: 'Escanear para POS',
           initialBurstMode: true,
           enableBurstToggle: true,
           onProductResolved: _addProductToCart,

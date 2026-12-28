@@ -22,7 +22,7 @@ class _StockLookupScreenState extends ConsumerState<StockLookupScreen> {
     await Navigator.of(context).push<CatalogItem>(
       MaterialPageRoute(
         builder: (_) => ProductVisionScanner(
-          title: 'Consulta Rápida de Producto',
+          title: 'Consulta Rápida',
           initialBurstMode: false,
           enableBurstToggle: false,
           onProductResolved: (item) {

@@ -209,7 +209,7 @@ class _PhysicalCountScreenState extends ConsumerState<PhysicalCountScreen> {
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
         builder: (_) => ProductVisionScanner(
-          title: 'Conteo Físico (Modo Ráfaga)',
+          title: 'Conteo Físico',
           initialBurstMode: true,
           enableBurstToggle: true,
           onProductResolved: (item) => _addOrIncrementItem(item),

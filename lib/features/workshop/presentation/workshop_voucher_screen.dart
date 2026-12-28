@@ -39,7 +39,7 @@ class _WorkshopVoucherScreenState extends ConsumerState<WorkshopVoucherScreen> {
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
         builder: (_) => ProductVisionScanner(
-          title: 'Escanear Repuesto para Taller',
+          title: 'Repuesto de Taller',
           initialBurstMode: false,
           enableBurstToggle: false,
           onProductResolved: (item) {
