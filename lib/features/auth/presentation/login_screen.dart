@@ -73,15 +73,18 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         color: PaomarColors.primaryDark,
                         borderRadius: BorderRadius.circular(18),
                       ),
-                      child: const Column(
+                      child: Column(
                         children: [
-                          Icon(
-                            Icons.build_circle_outlined,
-                            size: 56,
-                            color: Colors.white,
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(14),
+                            child: Image.asset(
+                              'assets/images/logo.webp',
+                              height: 76,
+                              fit: BoxFit.contain,
+                            ),
                           ),
-                          SizedBox(height: 12),
-                          Text(
+                          const SizedBox(height: 12),
+                          const Text(
                             "PAOMAR MOTOR'S E.I.R.L.",
                             textAlign: TextAlign.center,
                             style: TextStyle(
@@ -91,8 +94,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                               letterSpacing: 0.8,
                             ),
                           ),
-                          SizedBox(height: 4),
-                          Text(
+                          const SizedBox(height: 4),
+                          const Text(
                             'Lubricantes • Repuestos • Taller Automotriz',
                             textAlign: TextAlign.center,
                             style: TextStyle(
