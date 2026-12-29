@@ -28,7 +28,7 @@ class _ContextSelectorScreenState extends ConsumerState<ContextSelectorScreen> {
         ref.read(authControllerProvider).valueOrNull?.user?.branchId;
     final defaultBranchId = (userBranchId != null && userBranchId.isNotEmpty)
         ? userBranchId
-        : '00000000-0000-0000-0000-000000000001';
+        : '01940000-0000-7000-8000-000000000001';
 
     _branches = [
       BranchOption(
@@ -36,7 +36,7 @@ class _ContextSelectorScreenState extends ConsumerState<ContextSelectorScreen> {
         name: 'Sede Principal - Mostrador y Taller',
         warehouses: const [
           WarehouseOption(
-            id: '00000000-0000-0000-0000-000000000101',
+            id: '01940000-0000-7000-8000-000000000002',
             name: 'Almacén Central de Repuestos',
           ),
           WarehouseOption(
